@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "PhotoMap · 时光足迹",
+  "short_name": "PhotoMap",
+  "display": "standalone",
+  "theme_color": "#daf1ff",
+  "background_color": "#edf8ff",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
