@@ -1,12 +1,12 @@
 # PhotoMap v1.0
 
-[打开 PhotoMap](https://jhhrr.github.io/PhotoMap/) · [下载全图库快捷指令](https://jhhrr.github.io/PhotoMap/PhotoMap-Library.shortcut) · [下载手选快捷指令](https://jhhrr.github.io/PhotoMap/PhotoMap.shortcut)
+[打开 PhotoMap](https://jhhrr.github.io/PhotoMap/) · [下载全图库快捷指令](https://jhhrr.github.io/PhotoMap/PhotoMap-Library.zip)
 
 用照片拍摄时间和经纬度，在浏览器中探索地图、时间轴和拍摄节律。本仓库包含静态发布文件。
 
 ## 在 iPhone 使用
 
-用 Safari 打开网页，从共享菜单选择「添加到主屏幕」。首次打开保持联网。可直接选择带 EXIF 的照片，或使用首页「全图库导入」下载 PhotoMap-Library，运行并确认后查找所有已授权照片，保存 PhotoMap-Library.txt 到本机再导入。大图库运行中断时可在查找操作中按年月分批。快捷指令已签名，尚未进行 iPhone 真机验证。
+用 Safari 打开网页，从共享菜单选择「添加到主屏幕」。首次打开保持联网。可直接选择带 EXIF 的照片，或使用首页「全图库导入」下载 ZIP，用「文件」解压并添加 PhotoMap-Library.shortcut，运行 PhotoMap-Library 并确认后查找所有已授权照片，保存 PhotoMap-Library.txt 到本机再导入。大图库运行中断时可在查找操作中按年月分批。快捷指令已签名，尚未进行 iPhone 真机验证。
 
 ## 数据与隐私
 

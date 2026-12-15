@@ -1,4 +1,4 @@
-const files=["assets/index-BcEv6fa4.css","assets/index-Bfekt8vc.js","assets/full.esm-DoFl4RTa.js","index.html","PhotoMap-Library.shortcut","PhotoMap.shortcut","app.webmanifest","beijing.json","icon180.png","icon192.png","icon512.png","pin.svg","places.json","regions.json","relief.jpg","sphere.json","world-atlas-LICENSE.txt","world.json"], version="4ce2f12436d635";
+const files=["assets/index-L0c5Xtzf.css","assets/index-BwqEEokY.js","assets/full.esm-DoFl4RTa.js","index.html","PhotoMap-Library.shortcut","PhotoMap-Library.zip","PhotoMap.shortcut","app.webmanifest","beijing.json","icon180.png","icon192.png","icon512.png","pin.svg","places.json","regions.json","relief.jpg","sphere.json","world-atlas-LICENSE.txt","world.json"], version="e1f70468d4d29c";
 const prefix = "PhotoMap:" + self.registration.scope + ":";
 const name = prefix + version;
 const urls = new Set(
@@ -9,7 +9,9 @@ self.addEventListener("install", (e) =>
     caches
       .open(name)
       .then((c) =>
-        c.addAll([...urls].map((u) => new Request(u, { cache: "reload" }))),
+        c
+          .addAll([...urls].map((u) => new Request(u, { cache: "reload" })))
+          .then(() => self.skipWaiting()),
       ),
   ),
 );
