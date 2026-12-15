@@ -1,6 +1,6 @@
 # PhotoMap v1.0
 
-[打开 PhotoMap](https://jhr6040-lang.github.io/PhotoMap/) · [下载 iPhone 快捷指令](https://jhr6040-lang.github.io/PhotoMap/PhotoMap.shortcut)
+[打开 PhotoMap](https://jhhrr.github.io/PhotoMap/) · [下载 iPhone 快捷指令](https://jhhrr.github.io/PhotoMap/PhotoMap.shortcut)
 
 用照片拍摄时间和经纬度，在浏览器中探索地图、时间轴和拍摄节律。本仓库包含静态发布文件。
 
